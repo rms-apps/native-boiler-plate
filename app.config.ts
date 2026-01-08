@@ -36,6 +36,10 @@ export default {
       resizeMode: 'contain',
       backgroundColor: '#ffffff',
     },
+    // notification: {
+    //   icon: './assets/images/notification-icon.png',
+    //   color: '#007AFF',
+    // },
     ios: {
       supportsTablet: true,
       bundleIdentifier: constants.iosBundleId,
@@ -72,8 +76,8 @@ export default {
           backgroundColor: '#ffffff',
         },
       ],
-      'expo-font',
       'expo-build-properties',
+      'expo-web-browser',
     ],
     experiments: {
       typedRoutes: true,

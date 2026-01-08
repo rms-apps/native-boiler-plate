@@ -3,10 +3,12 @@ export enum THEME {
   DARK = 'dark',
 }
 
-export enum SCREEN {
-  Home = 'home',
-}
-
-export const DEFAULT_THEME = THEME.DARK;
-export const BOTTOM_TAB_BAR_HEIGHT = 80;
+export const BUFFER_PADDING = 16;
+export const BOTTOM_TAB_BAR_HEIGHT = 60;
 export const MODEL_CONTENT_PADDING_BOTTOM = 40;
+
+export const SETTINGS = {
+  DEFAULT_THEME: THEME.DARK,
+  DEFAULT_SOUND_ENABLED: false,
+  DEFAULT_ONBOARDING_STATE: false,
+};

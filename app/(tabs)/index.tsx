@@ -1,11 +1,12 @@
-import { ThemedView } from '@/components/common/Themed/ThemedView';
-import { ThemedText } from '@/components/common/Themed/ThemedText';
+import { Home } from '@/components/home';
+import { Header } from '@/components/common/Header';
 
 const HomeScreen = () => {
   return (
-    <ThemedView className="flex-1 px-6 py-12 items-center justify-center">
-      <ThemedText>Home Page</ThemedText>
-    </ThemedView>
+    <>
+      <Header title="Home" icon={null} />
+      <Home />
+    </>
   );
 };
 
