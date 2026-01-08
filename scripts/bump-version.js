@@ -34,7 +34,7 @@ console.log(`📦 Bumped to version: ${newVersion}`);
 
 // Auto Commit and Push
 try {
-  execSync('git add version.json', { stdio: 'inherit' });
+  execSync('git add .', { stdio: 'inherit' });
   execSync(`git commit -m "chore: bump version to ${newVersion}"`, {
     stdio: 'inherit',
   });

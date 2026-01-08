@@ -1,12 +1,8 @@
 import { create } from 'zustand';
-import type { Theme } from '@/lib/type/common';
+import { SETTINGS } from '@/lib/constants/common';
+import { THEME, Theme } from '@rms-apps/ui-utils';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import {
-  THEME,
-  DEFAULT_THEME,
-  DEFAULT_SOUND_ENABLED,
-} from '@/lib/constants/common';
 
 interface SettingsState {
   theme: Theme;
@@ -18,15 +14,14 @@ interface SettingsState {
   setHasHydrated: (hasHydrated: boolean) => void;
 }
 
-let storeSet: (partial: Partial<SettingsState>, replace?: boolean) => void;
-
 export const useSettingsStore = create<SettingsState>()(
   persist(
     (set) => {
       return {
         hasHydrated: false,
-        theme: DEFAULT_THEME,
-        isSoundEnabled: DEFAULT_SOUND_ENABLED,
+        theme: SETTINGS.DEFAULT_THEME,
+        isSoundEnabled: SETTINGS.DEFAULT_SOUND_ENABLED,
+        isOnboardingCompleted: SETTINGS.DEFAULT_ONBOARDING_STATE,
 
         toggleTheme: () =>
           set((state) => ({

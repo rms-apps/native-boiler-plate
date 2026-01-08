@@ -1,7 +1,7 @@
 import { Link, Stack } from 'expo-router';
 import { StyleSheet } from 'react-native';
-import { ThemedText } from '@/components/common/Themed/ThemedText';
-import { ThemedView } from '@/components/common/Themed/ThemedView';
+import { ThemedView } from '@rms-apps/ui-themed-view';
+import { ThemedText } from '@rms-apps/ui-themed-text';
 
 export default function NotFoundScreen() {
   return (
@@ -10,7 +10,7 @@ export default function NotFoundScreen() {
       <ThemedView style={styles.container}>
         <ThemedText>This screen doesn't exist.</ThemedText>
         <Link href="/settings" style={styles.link}>
-          <ThemedText>Go to Setings!</ThemedText>
+          <ThemedText>Go to home screen!</ThemedText>
         </Link>
       </ThemedView>
     </>
